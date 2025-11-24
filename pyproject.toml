@@ -55,7 +55,7 @@ dev = [
   "bandit>=1.7,<2",
   "build>=1,<2",
   "twine>=5,<7",
-  "pre-commit>=3.7,<4",
+  "pre-commit>=3.7,<5",
 ]
 test = [
   "pytest>=8,<9",
