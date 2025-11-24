@@ -48,7 +48,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-  "pytest>=8,<9",
+  "pytest>=8,<10",
   "ruff>=0.6",
   "mypy>=1.10",
   "pip-audit>=2.7,<3",
@@ -58,7 +58,7 @@ dev = [
   "pre-commit>=3.7,<4",
 ]
 test = [
-  "pytest>=8,<9",
+  "pytest>=8,<10",
 ]
 
 [project.scripts]
